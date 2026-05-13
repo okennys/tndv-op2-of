@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-tndv-dark: #0f0f0e;
+  --color-tndv-orange: #984200;
+  --color-tndv-orange-hover: #b45305;
+  --color-tndv-gray: #585F69;
+  --color-tndv-gray-light: #a3a3b0;
+  --color-tndv-bg: #F8F9FA;
+  
+  --font-sans: 'Figtree', ui-sans-serif, system-ui, sans-serif;
+  --font-heading: 'Figtree', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: 'Figtree', sans-serif;
+    background-color: var(--color-tndv-bg);
+    color: var(--color-tndv-gray);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Figtree', sans-serif;
+    color: var(--color-tndv-dark);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-tndv-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-tndv-orange);
+}
